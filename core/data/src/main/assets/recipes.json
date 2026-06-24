@@ -1,0 +1,92 @@
+[
+  {
+    "id": "local_001",
+    "title": "Classic Omelette",
+    "ingredients": ["eggs", "butter", "milk", "cheese", "salt", "pepper"],
+    "instructions": "Beat eggs with milk and seasoning. Melt butter in a pan over medium heat. Pour in egg mixture. When edges set, add cheese and fold. Serve immediately."
+  },
+  {
+    "id": "local_002",
+    "title": "Pasta Aglio e Olio",
+    "ingredients": ["pasta", "garlic", "olive oil", "parsley", "chilli flakes", "parmesan"],
+    "instructions": "Cook pasta al dente. Fry sliced garlic in olive oil until golden. Toss with pasta, parsley and chilli. Top with parmesan."
+  },
+  {
+    "id": "local_003",
+    "title": "Grilled Cheese Sandwich",
+    "ingredients": ["bread", "butter", "cheese"],
+    "instructions": "Butter the outside of two bread slices. Add cheese between them. Grill in a pan until golden and melted on both sides."
+  },
+  {
+    "id": "local_004",
+    "title": "Banana Pancakes",
+    "ingredients": ["banana", "eggs", "oats", "milk", "baking powder", "vanilla"],
+    "instructions": "Mash banana with eggs. Mix in oats, milk, baking powder and vanilla. Cook spoonfuls in a non-stick pan until bubbles form. Flip and cook through."
+  },
+  {
+    "id": "local_005",
+    "title": "Tomato Soup",
+    "ingredients": ["tomatoes", "onion", "garlic", "olive oil", "vegetable stock", "cream", "basil"],
+    "instructions": "Sauté onion and garlic in oil. Add chopped tomatoes and stock. Simmer 20 minutes. Blend smooth, stir in cream and fresh basil."
+  },
+  {
+    "id": "local_006",
+    "title": "Fried Rice",
+    "ingredients": ["rice", "eggs", "soy sauce", "garlic", "onion", "oil", "frozen peas", "carrot"],
+    "instructions": "Fry garlic and onion in oil. Add cold cooked rice and stir fry. Push aside, scramble eggs, mix through. Season with soy sauce, add peas and carrot."
+  },
+  {
+    "id": "local_007",
+    "title": "Chicken Stir Fry",
+    "ingredients": ["chicken breast", "broccoli", "soy sauce", "garlic", "ginger", "sesame oil", "cornstarch"],
+    "instructions": "Slice chicken, marinate in soy and cornstarch. Stir fry garlic and ginger, add chicken until cooked. Add broccoli, sauce and finish with sesame oil."
+  },
+  {
+    "id": "local_008",
+    "title": "Baked Potato",
+    "ingredients": ["potato", "butter", "sour cream", "cheese", "chives"],
+    "instructions": "Prick potato, rub with oil and salt. Bake at 200°C for 60 minutes. Split open, add butter, sour cream, cheese and chives."
+  },
+  {
+    "id": "local_009",
+    "title": "Greek Salad",
+    "ingredients": ["tomatoes", "cucumber", "red onion", "olives", "feta cheese", "olive oil", "oregano"],
+    "instructions": "Chop tomatoes, cucumber and onion. Combine with olives and feta. Dress with olive oil and dried oregano."
+  },
+  {
+    "id": "local_010",
+    "title": "Lentil Soup",
+    "ingredients": ["lentils", "onion", "garlic", "carrots", "tomatoes", "cumin", "vegetable stock", "olive oil"],
+    "instructions": "Sauté onion, garlic and carrot. Add lentils, tomatoes, cumin and stock. Simmer 25 minutes until lentils are soft. Season to taste."
+  },
+  {
+    "id": "local_011",
+    "title": "French Toast",
+    "ingredients": ["bread", "eggs", "milk", "butter", "cinnamon", "vanilla", "sugar"],
+    "instructions": "Whisk eggs with milk, cinnamon, vanilla and sugar. Dip bread slices in mixture. Fry in butter until golden on both sides."
+  },
+  {
+    "id": "local_012",
+    "title": "Bean Burrito",
+    "ingredients": ["tortilla", "beans", "cheese", "sour cream", "salsa", "lettuce", "onion"],
+    "instructions": "Heat beans, season. Warm tortilla. Layer beans, cheese, sour cream, salsa, onion and lettuce. Roll tightly."
+  },
+  {
+    "id": "local_013",
+    "title": "Mushroom Risotto",
+    "ingredients": ["arborio rice", "mushrooms", "onion", "garlic", "white wine", "parmesan", "butter", "vegetable stock"],
+    "instructions": "Sauté onion and garlic. Add rice, toast briefly, add wine. Gradually add warm stock, stirring constantly. Stir through mushrooms, butter and parmesan."
+  },
+  {
+    "id": "local_014",
+    "title": "Avocado Toast",
+    "ingredients": ["bread", "avocado", "lemon", "salt", "chilli flakes", "eggs"],
+    "instructions": "Toast bread. Mash avocado with lemon juice and salt. Spread on toast. Top with a poached egg and chilli flakes."
+  },
+  {
+    "id": "local_015",
+    "title": "Tuna Pasta",
+    "ingredients": ["pasta", "tuna", "olive oil", "garlic", "tomatoes", "capers", "parsley"],
+    "instructions": "Cook pasta. Fry garlic, add tomatoes and simmer 10 minutes. Stir through drained tuna and capers. Toss with pasta and fresh parsley."
+  }
+]

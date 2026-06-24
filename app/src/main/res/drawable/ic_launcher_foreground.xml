@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!--
+        A simple pantry jar / storage icon.
+        Outer shape: a mason jar (rectangle body + narrower neck + lid).
+        Centred within the 108dp safe zone (72dp inner safe area starts at 18dp offset).
+    -->
+
+    <!-- Jar lid -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,38 L70,38 L70,44 Q54,42 38,44 Z" />
+
+    <!-- Jar neck -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,44 L68,44 L68,50 L40,50 Z" />
+
+    <!-- Jar body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,50 Q32,52 32,54 L32,76 Q32,80 36,80 L72,80 Q76,80 76,76 L76,54 Q76,52 74,50 Z" />
+
+    <!-- Contents fill (light green tint) -->
+    <path
+        android:fillColor="#8AF58B"
+        android:pathData="M35,56 L73,56 L73,76 Q73,77 72,77 L36,77 Q35,77 35,76 Z" />
+
+    <!-- Lid band highlight -->
+    <path
+        android:fillColor="#C8F5C8"
+        android:pathData="M38,38 L70,38 L70,40 L38,40 Z" />
+
+</vector>
